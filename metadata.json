@@ -1,0 +1,8 @@
+{
+  "name": "Pleroma Wave Engine",
+  "description": "A high-fidelity bio-resonance visualizer and wave generator for neural reset and amygdala coherence, utilizing binaural beats and specific frequency harmonics.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "vibrate": true
+}
